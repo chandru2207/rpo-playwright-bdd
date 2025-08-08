@@ -1,0 +1,23 @@
+{
+  "name": "rpo---bdd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "bddgen": "npx bddgen",
+    "playwright-test": "npx playwright test --reporter=html,list --headed",
+    "test": "npm run bddgen && npm run playwright-test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.1.0",
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.2.0",
+    "playwright-bdd": "^8.3.1"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
