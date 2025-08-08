@@ -7,7 +7,7 @@ test.describe('Test suite for the Login process', () => {
     await Given('User on the login Page', null, { loginpage, page }); 
     await When('User enter the valid phone "9080928402" and password "Chandru@123"', null, { loginpage }); 
     await And('User click on the login button', null, { loginpage }); 
-    await Then('User should get the success message - "Login successful! Welcome"', null, { loginpage }); 
+    await Then('User should get the success message - "Login successful! Welcome"', null, { loginpage, page }); 
     await Then('User should redirect to the Home Page', null, { loginpage, page }); 
   });
 
@@ -21,7 +21,7 @@ test.describe('Test suite for the Login process', () => {
     await Given('User on the login Page and click login with OTP', null, { loginpage }); 
     await When('User enter the valid phone "9080928402" and click on Send OTP', null, { loginpage, page }); 
     await And('User enter the valid OTP for "9080928402" and click on verify button', null, { loginpage }); 
-    await Then('User should get the success message - "Login successful! Welcome, Chandru S T."', null, { loginpage }); 
+    await Then('User should get the success message - "Login successful! Welcome, Chandru S T."', null, { loginpage, page }); 
   });
 
   test.describe('Verify login with the multiple credentials', () => {
@@ -30,7 +30,7 @@ test.describe('Test suite for the Login process', () => {
       await Given('User on the login Page', null, { loginpage, page }); 
       await When('User enter the valid phone "9080928402" and password "Chandru@123"', null, { loginpage }); 
       await And('User click on the login button', null, { loginpage }); 
-      await Then('User should get the success message - "Login successful! Welcome"', null, { loginpage }); 
+      await Then('User should get the success message - "Login successful! Welcome"', null, { loginpage, page }); 
       await Then('User should redirect to the Home Page', null, { loginpage, page }); 
     });
 

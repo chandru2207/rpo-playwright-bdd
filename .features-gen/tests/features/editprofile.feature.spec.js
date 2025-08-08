@@ -7,15 +7,15 @@ test.describe('Profile update verification', () => {
     await Given('User on the login Page', null, { loginpage, page }); 
     await When('User enter the valid phone "9080928402" and password "Chandru@123"', null, { loginpage }); 
     await And('User click on the login button', null, { loginpage }); 
-    await Then('User should get the success message - "Login successful! Welcome, Chandru S T."', null, { loginpage }); 
+    await Then('User should get the success message - "Login successful! Welcome, Chandru S T."', null, { loginpage, page }); 
     await Then('User should redirect to the Home Page', null, { loginpage, page }); 
   });
   
   test('Verify the profile update with image and email', async ({ Given, profilepage, When, page, And, Then, loginpage }) => { 
     await Given('User on the edit profile Page "https://dev.rpo.ae/en/settings/profile"', null, { profilepage }); 
     await When('User click edit profile icon', null, { profilepage, page }); 
-    await And('User uploaded the image and enter the email', {"dataTable":{"rows":[{"cells":[{"value":"email"}]},{"cells":[{"value":"chandru@gmail.com"}]}]}}, { profilepage }); 
-    await Then('User should get the success message - "Profile updated successfully"', null, { loginpage }); 
+    await And('User uploaded the image and enter the email', {"dataTable":{"rows":[{"cells":[{"value":"email"}]},{"cells":[{"value":"chandr172@gmail.com"}]}]}}, { profilepage }); 
+    await Then('User should get the success message - "Profile updated successfully"', null, { loginpage, page }); 
   });
 
 });

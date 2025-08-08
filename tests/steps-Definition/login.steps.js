@@ -19,8 +19,8 @@ When('User click on the login button', async ({ loginpage }) => {
 
 });
 
-Then('User should get the success message - {string}', async ({ loginpage }, message) => {
-  await expect(loginpage.success).toContainText(message);
+Then('User should get the success message - {string}', async ({ loginpage, page }, message) => {
+  await expect(page.locator(loginpage.success).first()).toContainText(message);
 });
 
 When('User click on the login button with blank fields', async ({ loginpage }) => {

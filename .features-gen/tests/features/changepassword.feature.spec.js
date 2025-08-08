@@ -7,7 +7,7 @@ test.describe('Change Password verification', () => {
     await Given('User on the login Page', null, { loginpage, page }); 
     await When('User enter the valid phone "9080928402" and password "Chandru@123"', null, { loginpage }); 
     await And('User click on the login button', null, { loginpage }); 
-    await Then('User should get the success message - "Login successful! Welcome, Chandru S T."', null, { loginpage }); 
+    await Then('User should get the success message - "Login successful! Welcome, Chandru S T."', null, { loginpage, page }); 
     await Then('User should redirect to the Home Page', null, { loginpage, page }); 
   });
   

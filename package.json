@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "bddgen": "npx bddgen",
-    "playwright-test": "npx playwright test --reporter=html,list --headed",
+    "playwright-test": "npx playwright test --reporter=html --headed",
     "test": "npm run bddgen && npm run playwright-test"
   },
   "keywords": [],

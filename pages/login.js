@@ -5,7 +5,7 @@ class LoginPage {
         this.phone = page.locator('#phoneNumber');
         this.password = page.getByPlaceholder('Password');
         this.loginbtn = page.locator('button[type="button"]').nth(1);
-        this.success = page.locator('#notistack-snackbar');
+        this.success = '#notistack-snackbar';
         this.loginwithOTPurl = page.getByText('Login with OTP');
         this.sendOTP = page.getByText('Send OTP');
         this.OTPfield = page.getByPlaceholder('Enter OTP');
